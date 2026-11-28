@@ -2,15 +2,16 @@
 
 Examples (run from this directory)::
 
-    uv run python run_corridor.py --max_steps 4000                  # headless smoke test
-    uv run python run_corridor.py --viz newton_gl                   # with a viewer window
-    uv run python run_corridor.py --save_every 25 --max_steps 4000  # also dump camera + LiDAR images to outputs/
-    uv run python run_corridor.py --num_envs 4 --seed 3             # 4 chairs in parallel, another layout
+    uv run python experiments/corridor/run_corridor.py --max_steps 4000                  # headless smoke test
+    uv run python experiments/corridor/run_corridor.py --viz newton_gl                   # with a viewer window
+    uv run python experiments/corridor/run_corridor.py --save_every 25 --max_steps 4000  # also dump camera + LiDAR images to outputs/
+    uv run python experiments/corridor/run_corridor.py --num_envs 4 --seed 3             # 4 chairs in parallel, another layout
 """
 
 from __future__ import annotations
 
 import argparse
+import sys
 import math
 import os
 import platform
@@ -27,7 +28,8 @@ parser.add_argument("--episode_seconds", type=float, default=90.0, help="Episode
 parser.add_argument("--controller", choices=("planner", "constant"), default="planner", help="LiDAR local planner or fixed command.")
 parser.add_argument("--cmd", type=float, nargs=2, default=(0.3, 0.0), metavar=("V", "W"), help="Fixed (m/s, rad/s) command.")
 parser.add_argument("--save_every", type=int, default=0, help="Save sensor images every N control steps (0 = off).")
-parser.add_argument("--output_dir", type=Path, default=Path("outputs"), help="Where --save_every writes images.")
+parser.add_argument("--output_dir", type=Path, default=Path(__file__).resolve().parent / "outputs",
+                    help="Where --save_every writes images.")
 parser.add_argument("--render_hz", type=float, default=30.0, help="Viewer refresh rate (only with --viz).")
 parser.add_argument("--software_gl", action="store_true", help="Rasterise the viewer on the CPU (llvmpipe) instead of the GPU.")
 add_launcher_args(parser)
@@ -55,6 +57,7 @@ from isaaclab.scene import InteractiveScene  # noqa: E402
 from isaaclab.utils import configclass  # noqa: E402
 from isaaclab.utils.math import quat_apply, quat_apply_inverse  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # Simulations/: the shared wheelmo_sim package
 from wheelmo_sim.controller import LocalPlanner, LocalPlannerCfg, ObstacleMemory  # noqa: E402
 from wheelmo_sim.corridor_layout import CorridorSpec, generate_corridor_layout  # noqa: E402
 from wheelmo_sim.scene import WheelchairCorridorSceneCfg, make_scene_cfg  # noqa: E402
