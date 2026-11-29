@@ -1,0 +1,3 @@
+load,mass_kg,rear_load_n,turning_diameter_m,ideal_diameter_m,pivot_drift_m,yaw_rate_deg_s,yaw_rate_cmd_deg_s,yaw_shortfall_pct,caster_angles_deg,caster_flip_s,swept_area_m2,slip_l_mm_s,slip_l_pct,side_slip_l_mm_s,torque_l_mean,slip_r_mm_s,slip_r_pct,side_slip_r_mm_s,torque_r_mean,torque_peak,caster_scrub_m,max_tilt_deg
+empty,25.86,96.0,1.473,1.473,0.013,71.7,72.1,0.53,"[102, 69]",0.39,1.701,8.6,2.15,1.9,0.95,4.4,1.09,1.9,0.1,3.27,0.073,0.37
+occupied,105.86,400.2,1.473,1.473,0.014,71.3,72.1,1.0,"[102, 68]",0.4,1.702,11.2,2.81,4.2,4.05,3.2,0.8,4.2,0.42,9.06,0.105,0.41

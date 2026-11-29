@@ -498,7 +498,9 @@ What we learned getting it running:
 
 - STEP export as an assembly with named parts, plus separate STEPs for the parts the kit attaches to.
 - Write tyre friction and joint damping into the USD.
-- Bring the Staxi into `../Simulations`, with drive-kit and occupant placeholders.
+- ~~Bring the Staxi into `../Simulations`, with drive-kit and occupant placeholders.~~ Done (2026-11-28):
+  `../Simulations/wheelmo_sim/staxi.py` (driven rear wheels, occupant, tyre friction), first used by
+  `../Simulations/experiments/tank_turn/`.
 - Sensor-placement study: see `../sensor_placement_strategy.md`.
 - Optional: sample real colours from the scan texture; measure the known estimates above.
 - Rear wheels: confirm or model the plate-like material inside the left wheel, and the rod-to-brake-bar

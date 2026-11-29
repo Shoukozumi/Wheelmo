@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "test": "square",
+  "mu": 0.25,
+  "speed": 0.4,
+  "accel": 1.0,
+  "torque": 40.0,
+  "crr": 0.015,
+  "side": 3.0,
+  "physics_hz": 480,
+  "physics": "newton_mjwarp",
+  "cone": "elliptic",
+  "impratio": 10.0,
+  "occupant": {
+   "mass": 80.0,
+   "com": [
+    0.12,
+    0.0,
+    0.71
+   ],
+   "size": [
+    0.5,
+    0.4,
+    0.8
+   ]
+  }
+ },
+ "rows": [
+  {
+   "load": "empty",
+   "corner_ratio": -1.0,
+   "corner_style": "stop and spin",
+   "corridor_width_max_m": 1.117,
+   "corridor_widths_m": [
+    1.116,
+    1.117,
+    1.117,
+    1.117
+   ],
+   "corner_time_s": 9.5,
+   "slip_l_mm_s": 4.4,
+   "slip_l_pct": 1.69,
+   "side_slip_l_mm_s": 0.7,
+   "torque_l_mean": 0.68,
+   "slip_r_mm_s": 2.3,
+   "slip_r_pct": 0.87,
+   "side_slip_r_mm_s": 0.7,
+   "torque_r_mean": 0.64,
+   "torque_peak": 3.3,
+   "caster_scrub_m": 0.105,
+   "max_tilt_deg": 0.4
+  },
+  {
+   "load": "empty",
+   "corner_ratio": -0.5,
+   "corner_style": "arc, inner wheel -0.50x",
+   "corridor_width_max_m": 1.146,
+   "corridor_widths_m": [
+    1.146,
+    1.145,
+    1.146,
+    1.146
+   ],
+   "corner_time_s": 8.9,
+   "slip_l_mm_s": 4.4,
+   "slip_l_pct": 2.55,
+   "side_slip_l_mm_s": 0.6,
+   "torque_l_mean": 0.61,
+   "slip_r_mm_s": 1.5,
+   "slip_r_pct": 0.39,
+   "side_slip_r_mm_s": 0.6,
+   "torque_r_mean": 0.49,
+   "torque_peak": 3.05,
+   "caster_scrub_m": 0.127,
+   "max_tilt_deg": 0.4
+  },
+  {
+   "load": "empty",
+   "corner_ratio": 0.0,
+   "corner_style": "arc, inner wheel +0.00x",
+   "corridor_width_max_m": 0.988,
+   "corridor_widths_m": [
+    0.988,
+    0.986,
+    0.986,
+    0.986
+   ],
+   "corner_time_s": 8.7,
+   "slip_l_mm_s": 3.0,
+   "slip_l_pct": 1.12,
+   "side_slip_l_mm_s": 0.6,
+   "torque_l_mean": 0.59,
+   "slip_r_mm_s": 1.6,
+   "slip_r_pct": 0.43,
+   "side_slip_r_mm_s": 0.6,
+   "torque_r_mean": 0.5,
+   "torque_peak": 2.85,
+   "caster_scrub_m": 0.107,
+   "max_tilt_deg": 0.4
+  },
+  {
+   "load": "empty",
+   "corner_ratio": 0.25,
+   "corner_style": "arc, inner wheel +0.25x",
+   "corridor_width_max_m": 0.899,
+   "corridor_widths_m": [
+    0.896,
+    0.898,
+    0.898,
+    0.899
+   ],
+   "corner_time_s": 8.4,
+   "slip_l_mm_s": 3.0,
+   "slip_l_pct": 2.73,
+   "side_slip_l_mm_s": 0.6,
+   "torque_l_mean": 0.58,
+   "slip_r_mm_s": 2.0,
+   "slip_r_pct": 0.56,
+   "side_slip_r_mm_s": 0.6,
+   "torque_r_mean": 0.56,
+   "torque_peak": 2.73,
+   "caster_scrub_m": 0.099,
+   "max_tilt_deg": 0.4
+  },
+  {
+   "load": "empty",
+   "corner_ratio": 0.5,
+   "corner_style": "arc, inner wheel +0.50x",
+   "corridor_width_max_m": 0.911,
+   "corridor_widths_m": [
+    0.896,
+    0.911,
+    0.908,
+    0.908
+   ],
+   "corner_time_s": 8.0,
+   "slip_l_mm_s": 3.3,
+   "slip_l_pct": 1.82,
+   "side_slip_l_mm_s": 0.4,
+   "torque_l_mean": 0.65,
+   "slip_r_mm_s": 2.9,
+   "slip_r_pct": 0.86,
+   "side_slip_r_mm_s": 0.4,
+   "torque_r_mean": 0.65,
+   "torque_peak": 2.98,
+   "caster_scrub_m": 0.107,
+   "max_tilt_deg": 0.4
+  },
+  {
+   "load": "occupied",
+   "corner_ratio": -1.0,
+   "corner_style": "stop and spin",
+   "corridor_width_max_m": 1.108,
+   "corridor_widths_m": [
+    1.108,
+    1.108,
+    1.107,
+    1.107
+   ],
+   "corner_time_s": 9.4,
+   "slip_l_mm_s": 2.4,
+   "slip_l_pct": 0.82,
+   "side_slip_l_mm_s": 0.6,
+   "torque_l_mean": 2.48,
+   "slip_r_mm_s": 2.1,
+   "slip_r_pct": 0.87,
+   "side_slip_r_mm_s": 0.6,
+   "torque_r_mean": 2.43,
+   "torque_peak": 11.0,
+   "caster_scrub_m": 0.149,
+   "max_tilt_deg": 0.47
+  },
+  {
+   "load": "occupied",
+   "corner_ratio": -0.5,
+   "corner_style": "arc, inner wheel -0.50x",
+   "corridor_width_max_m": 1.158,
+   "corridor_widths_m": [
+    1.151,
+    1.158,
+    1.157,
+    1.158
+   ],
+   "corner_time_s": 9.0,
+   "slip_l_mm_s": 4.4,
+   "slip_l_pct": 2.39,
+   "side_slip_l_mm_s": 0.4,
+   "torque_l_mean": 2.53,
+   "slip_r_mm_s": 1.9,
+   "slip_r_pct": 0.49,
+   "side_slip_r_mm_s": 0.4,
+   "torque_r_mean": 1.87,
+   "torque_peak": 10.2,
+   "caster_scrub_m": 0.168,
+   "max_tilt_deg": 0.46
+  },
+  {
+   "load": "occupied",
+   "corner_ratio": 0.0,
+   "corner_style": "arc, inner wheel +0.00x",
+   "corridor_width_max_m": 0.996,
+   "corridor_widths_m": [
+    0.994,
+    0.995,
+    0.996,
+    0.996
+   ],
+   "corner_time_s": 8.7,
+   "slip_l_mm_s": 4.0,
+   "slip_l_pct": 1.27,
+   "side_slip_l_mm_s": 0.2,
+   "torque_l_mean": 2.56,
+   "slip_r_mm_s": 2.2,
+   "slip_r_pct": 0.6,
+   "side_slip_r_mm_s": 0.2,
+   "torque_r_mean": 1.97,
+   "torque_peak": 8.67,
+   "caster_scrub_m": 0.148,
+   "max_tilt_deg": 0.47
+  },
+  {
+   "load": "occupied",
+   "corner_ratio": 0.25,
+   "corner_style": "arc, inner wheel +0.25x",
+   "corridor_width_max_m": 0.907,
+   "corridor_widths_m": [
+    0.907,
+    0.899,
+    0.896,
+    0.895
+   ],
+   "corner_time_s": 8.5,
+   "slip_l_mm_s": 3.8,
+   "slip_l_pct": 3.58,
+   "side_slip_l_mm_s": 0.2,
+   "torque_l_mean": 2.35,
+   "slip_r_mm_s": 3.1,
+   "slip_r_pct": 0.93,
+   "side_slip_r_mm_s": 0.2,
+   "torque_r_mean": 2.25,
+   "torque_peak": 8.59,
+   "caster_scrub_m": 0.143,
+   "max_tilt_deg": 0.47
+  },
+  {
+   "load": "occupied",
+   "corner_ratio": 0.5,
+   "corner_style": "arc, inner wheel +0.50x",
+   "corridor_width_max_m": 0.915,
+   "corridor_widths_m": [
+    0.898,
+    0.915,
+    0.911,
+    0.911
+   ],
+   "corner_time_s": 8.1,
+   "slip_l_mm_s": 3.7,
+   "slip_l_pct": 2.04,
+   "side_slip_l_mm_s": 0.2,
+   "torque_l_mean": 2.44,
+   "slip_r_mm_s": 4.0,
+   "slip_r_pct": 1.18,
+   "side_slip_r_mm_s": 0.2,
+   "torque_r_mean": 2.48,
+   "torque_peak": 8.52,
+   "caster_scrub_m": 0.154,
+   "max_tilt_deg": 0.46
+  }
+ ]
+}

@@ -12,7 +12,7 @@ Simulations/
   tests/                      fast checks of wheelmo_sim that don't need the simulator (uv run pytest)
   experiments/
     corridor/                 placeholder power chair + LiDAR + 2 cameras in a cluttered corridor (working)
-    tank_turn/                Staxi with direct-drive rear wheels: spin-in-place, turning radius, square course (planned)
+    tank_turn/                Staxi with direct-drive rear wheels: spin-in-place, turning radius, square course (working)
     lidar_placement/          where to mount the LiDAR on the Staxi (planned)
 ```
 
@@ -52,7 +52,16 @@ URDF → USD conversion runs in the Isaac Lab checkout used by `Modeling/staxi/m
 
 ## Shared package `wheelmo_sim/`
 
-Today it holds the corridor demo's placeholder chair, sensors, corridor generator and planner:
+The Staxi (used by `tank_turn`, and next by `lidar_placement`):
+
+```
+staxi_geometry.py      paths to the Staxi CAD output, numbers read from its URDF, plan-view outline (pure Python)
+staxi.py               Staxi articulation: tyre friction, passive or torque-driven rear wheels, occupant, loads
+motor.py               wheel motors: PI speed control with ramp and torque limit, rolling resistance (torch)
+footprint.py           swept floor area, turning circle, narrowest L-corridor for a manoeuvre (shapely)
+```
+
+The corridor demo's placeholder chair, sensors, corridor generator and planner:
 
 ```
 wheelchair_spec.py     placeholder chair dimensions, masses, sensor mounts (pure Python)
@@ -66,5 +75,17 @@ controller.py          baseline LiDAR obstacle memory + dynamic-window local pla
 sensor_io.py           PNG writers for camera frames and LiDAR bird's-eye views
 ```
 
-Planned additions as the Staxi experiments need them: the Staxi articulation (passive or with driven rear
-wheels), floor/wall/light helpers, footprint and trajectory plotting.
+## Isaac Lab 3.0 notes for this environment
+
+- **Newton (the default engine) uses one friction coefficient per contact: the material's *dynamic* friction**
+  (`newton/_src/utils/import_usd.py`), and MuJoCo combines two surfaces by taking the larger. Give the floor and
+  the tyres the same value (`staxi.floor_material`).
+- **Don't read `body_link_lin_vel_w` or `projected_gravity_b` every step** on the Staxi: within a few seconds
+  the GPU faults with "CUDA error: unknown error" (code 999 under WSL2, at a random later call). Root pose and
+  velocity, joint states and the mass setters are fine; compute point velocities from the root's
+  (`experiments/tank_turn/run.py`).
+- **Torque-limited velocity drives limit-cycle.** An implicit actuator with a damping gain and an effort limit
+  flips between ±limit once it saturates. Use torque control with gains sized for the step
+  (`motor.WheelSpeedController`).
+- The launcher replaces `sim_cfg.physics` with the `--physics` preset: change solver settings (friction cone,
+  `impratio`, contact buffers) inside the `with launch_simulation(...)` block, before `SimulationContext`.

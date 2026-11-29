@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "test": "spin",
+  "mu": 0.25,
+  "speed": 0.4,
+  "accel": 1.0,
+  "torque": 40.0,
+  "crr": 0.015,
+  "side": 3.0,
+  "physics_hz": 480,
+  "physics": "newton_mjwarp",
+  "cone": "elliptic",
+  "impratio": 10.0,
+  "occupant": {
+   "mass": 80.0,
+   "com": [
+    0.12,
+    0.0,
+    0.71
+   ],
+   "size": [
+    0.5,
+    0.4,
+    0.8
+   ]
+  }
+ },
+ "rows": [
+  {
+   "load": "empty",
+   "mass_kg": 25.86,
+   "rear_load_n": 96.0,
+   "turning_diameter_m": 1.473,
+   "ideal_diameter_m": 1.473,
+   "pivot_drift_m": 0.013,
+   "yaw_rate_deg_s": 71.7,
+   "yaw_rate_cmd_deg_s": 72.1,
+   "yaw_shortfall_pct": 0.53,
+   "caster_angles_deg": [
+    102,
+    69
+   ],
+   "caster_flip_s": 0.39,
+   "swept_area_m2": 1.701,
+   "slip_l_mm_s": 8.6,
+   "slip_l_pct": 2.15,
+   "side_slip_l_mm_s": 1.9,
+   "torque_l_mean": 0.95,
+   "slip_r_mm_s": 4.4,
+   "slip_r_pct": 1.09,
+   "side_slip_r_mm_s": 1.9,
+   "torque_r_mean": 0.1,
+   "torque_peak": 3.27,
+   "caster_scrub_m": 0.073,
+   "max_tilt_deg": 0.37
+  },
+  {
+   "load": "occupied",
+   "mass_kg": 105.86,
+   "rear_load_n": 400.2,
+   "turning_diameter_m": 1.473,
+   "ideal_diameter_m": 1.473,
+   "pivot_drift_m": 0.014,
+   "yaw_rate_deg_s": 71.3,
+   "yaw_rate_cmd_deg_s": 72.1,
+   "yaw_shortfall_pct": 1.0,
+   "caster_angles_deg": [
+    102,
+    68
+   ],
+   "caster_flip_s": 0.4,
+   "swept_area_m2": 1.702,
+   "slip_l_mm_s": 11.2,
+   "slip_l_pct": 2.81,
+   "side_slip_l_mm_s": 4.2,
+   "torque_l_mean": 4.05,
+   "slip_r_mm_s": 3.2,
+   "slip_r_pct": 0.8,
+   "side_slip_r_mm_s": 4.2,
+   "torque_r_mean": 0.42,
+   "torque_peak": 9.06,
+   "caster_scrub_m": 0.105,
+   "max_tilt_deg": 0.41
+  }
+ ]
+}
