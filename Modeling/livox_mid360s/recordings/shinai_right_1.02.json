@@ -1,0 +1,173 @@
+{
+  "pcap": "shinai_right_1.02.pcap",
+  "note": "session B: shinai (3 cm diameter) upright, 1.02 m to its near edge (axis 1.035 m) to the sensor's RIGHT (looking from the connector toward the front). Found at azimuth 267.5 deg. User seated behind the sensor.",
+  "started_utc": "2026-12-02T03:56:23+00:00",
+  "seconds": 20.0,
+  "warmup_s": 0.0,
+  "sensor": {
+    "serial": "ARMCP8L0030814",
+    "device_type": 35,
+    "model": "Mid-360S",
+    "ip": "192.168.1.114",
+    "product_info": "DevType:Mid-360 FmType:App FmVer:35010108 BuildTime:2025/06/09",
+    "firmware": "35.1.1.8",
+    "loader": "35.1.99.1",
+    "hardware": "0.0.0.0",
+    "mac": "34:91:f0:34:c2:40",
+    "state": "sampling",
+    "core_temp_c": 61.02,
+    "diag_status": "0x0000",
+    "hms_codes": [
+      "0x04010002"
+    ],
+    "point_type": "Cartesian 32-bit",
+    "pattern_mode": "non-repetitive",
+    "detect_mode": "normal",
+    "target_work_mode": "sampling",
+    "imu_on": true,
+    "motor_speed_mode": "normal",
+    "status_sent_to": "192.168.1.50:56201 (from LiDAR port 56200)",
+    "points_sent_to": "192.168.1.50:56301 (from LiDAR port 56300)",
+    "imu_sent_to": "192.168.1.50:56401 (from LiDAR port 56400)"
+  },
+  "host_ip": "192.168.1.50",
+  "settings_used": {
+    "point_type": "spherical",
+    "imu_on": true,
+    "detect_mode": "normal"
+  },
+  "settings_restored": {
+    "point_type": "Cartesian 32-bit"
+  },
+  "packets": {
+    "status": 22,
+    "points": 41693,
+    "imu": 4002
+  },
+  "points": 4002048,
+  "point_rate_hz": 200077,
+  "point_packets_lost_estimate": 0,
+  "status_log": [
+    {
+      "t_s": 0.0,
+      "state": "sampling",
+      "core_temp_c": 60.78,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 1.0,
+      "state": "sampling",
+      "core_temp_c": 60.9,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 2.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 3.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 4.0,
+      "state": "sampling",
+      "core_temp_c": 61.15,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 5.0,
+      "state": "sampling",
+      "core_temp_c": 61.02,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 6.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 7.0,
+      "state": "sampling",
+      "core_temp_c": 61.02,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 8.0,
+      "state": "sampling",
+      "core_temp_c": 61.15,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 9.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 10.0,
+      "state": "sampling",
+      "core_temp_c": 61.02,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 11.0,
+      "state": "sampling",
+      "core_temp_c": 61.02,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 12.0,
+      "state": "sampling",
+      "core_temp_c": 61.15,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 13.0,
+      "state": "sampling",
+      "core_temp_c": 61.39,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 14.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 15.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 16.0,
+      "state": "sampling",
+      "core_temp_c": 61.39,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 17.0,
+      "state": "sampling",
+      "core_temp_c": 61.15,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 18.0,
+      "state": "sampling",
+      "core_temp_c": 61.27,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 19.0,
+      "state": "sampling",
+      "core_temp_c": 61.39,
+      "diag_status": "0x0000"
+    }
+  ],
+  "recorded_with": "Modeling/livox_mid360s/tools/recording/record.py"
+}

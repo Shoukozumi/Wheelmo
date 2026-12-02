@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+# Official Livox downloads (17 MB CSV, two 5 MB STEPs): fetched and checked by tools/fetch_sources.py
+source/
+# Real-sensor captures can be large; keep them on a shared drive
+*.pcap
+*_points.npz
+# patterns cut from recordings: the one the twin uses is copied to livox_mid360s/data/
+recordings/*_pattern.npz

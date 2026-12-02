@@ -1,0 +1,24 @@
+[project]
+name = "livox-mid360s"
+version = "0.1.0"
+description = "Digital twin of the Livox Mid-360S LiDAR: specs, scan pattern, Isaac Lab 3.0 (Newton) sensor"
+requires-python = ">=3.10"
+# specs.py and pattern.py need only numpy; livox_mid360s.isaac needs Isaac Lab 3.0.0 with the Newton backend
+# (the Simulations/ environment).
+dependencies = ["numpy"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["livox_mid360s"]
+
+[tool.setuptools.package-data]
+livox_mid360s = ["data/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+# dash (pulled in by an Isaac Lab dependency) registers a pytest plugin that only emits warnings
+addopts = ["-p", "no:dash"]

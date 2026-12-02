@@ -1,0 +1,1493 @@
+{
+  "pcap": "mid360s_table.pcap",
+  "note": "session A: scan pattern. Sensor upright on the desk, indoors, room still, nobody moving in view",
+  "started_utc": "2026-12-02T03:33:59+00:00",
+  "seconds": 180.0,
+  "warmup_s": 60.0,
+  "sensor": {
+    "serial": "ARMCP8L0030814",
+    "device_type": 35,
+    "model": "Mid-360S",
+    "ip": "192.168.1.114",
+    "product_info": "DevType:Mid-360 FmType:App FmVer:35010108 BuildTime:2025/06/09",
+    "firmware": "35.1.1.8",
+    "loader": "35.1.99.1",
+    "hardware": "0.0.0.0",
+    "mac": "34:91:f0:34:c2:40",
+    "state": "sampling",
+    "core_temp_c": 63.36,
+    "diag_status": "0x0000",
+    "hms_codes": [
+      "0x04010002"
+    ],
+    "point_type": "Cartesian 32-bit",
+    "pattern_mode": "non-repetitive",
+    "detect_mode": "normal",
+    "target_work_mode": "sampling",
+    "imu_on": true,
+    "motor_speed_mode": "normal",
+    "status_sent_to": "192.168.1.50:56201 (from LiDAR port 56200)",
+    "points_sent_to": "192.168.1.50:56301 (from LiDAR port 56300)",
+    "imu_sent_to": "192.168.1.50:56401 (from LiDAR port 56400)"
+  },
+  "host_ip": "192.168.1.50",
+  "settings_used": {
+    "point_type": "spherical",
+    "imu_on": true,
+    "detect_mode": "normal"
+  },
+  "settings_restored": {
+    "point_type": "Cartesian 32-bit"
+  },
+  "packets": {
+    "status": 180,
+    "points": 374995,
+    "imu": 35999
+  },
+  "points": 35999520,
+  "point_rate_hz": 199995,
+  "point_packets_lost_estimate": 0,
+  "status_log": [
+    {
+      "t_s": -60.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -59.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -58.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -57.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -56.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -55.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -54.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -53.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -52.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -51.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -50.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -49.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -48.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -47.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -46.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -45.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -44.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -43.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -42.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -41.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -40.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -39.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -38.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -37.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -36.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -35.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -34.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -33.0,
+      "state": "sampling",
+      "core_temp_c": 63.12,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -32.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -31.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -30.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -29.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -28.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -27.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -26.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -25.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -24.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -23.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -22.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -21.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -20.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -19.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -18.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -17.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -16.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -15.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -14.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -13.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -12.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -11.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -10.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -9.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -8.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -7.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -6.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -5.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -4.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -3.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -2.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": -1.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 0.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 1.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 2.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 3.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 4.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 5.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 6.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 7.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 8.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 9.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 10.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 11.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 12.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 13.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 14.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 15.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 16.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 17.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 18.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 19.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 20.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 21.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 22.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 23.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 24.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 25.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 26.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 27.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 28.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 29.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 30.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 31.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 32.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 33.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 34.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 35.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 36.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 37.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 38.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 39.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 40.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 41.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 42.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 43.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 44.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 45.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 46.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 47.0,
+      "state": "sampling",
+      "core_temp_c": 63.24,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 48.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 49.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 50.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 51.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 52.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 53.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 54.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 55.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 56.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 57.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 58.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 59.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 60.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 61.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 62.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 63.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 64.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 65.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 66.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 67.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 68.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 69.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 70.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 71.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 72.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 73.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 74.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 75.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 76.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 77.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 78.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 79.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 80.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 81.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 82.0,
+      "state": "sampling",
+      "core_temp_c": 63.98,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 83.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 84.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 85.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 86.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 87.0,
+      "state": "sampling",
+      "core_temp_c": 63.36,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 88.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 89.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 90.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 91.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 92.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 93.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 94.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 95.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 96.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 97.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 98.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 99.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 100.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 101.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 102.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 103.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 104.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 105.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 106.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 107.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 108.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 109.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 110.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 111.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 112.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 113.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 114.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 115.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 116.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 117.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 118.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 119.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 120.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 121.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 122.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 123.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 124.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 125.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 126.0,
+      "state": "sampling",
+      "core_temp_c": 63.49,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 127.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 128.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 129.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 130.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 131.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 132.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 133.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 134.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 135.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 136.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 137.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 138.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 139.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 140.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 141.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 142.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 143.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 144.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 145.0,
+      "state": "sampling",
+      "core_temp_c": 63.98,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 146.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 147.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 148.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 149.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 150.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 151.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 152.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 153.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 154.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 155.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 156.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 157.0,
+      "state": "sampling",
+      "core_temp_c": 64.1,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 158.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 159.0,
+      "state": "sampling",
+      "core_temp_c": 63.61,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 160.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 161.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 162.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 163.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 164.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 165.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 166.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 167.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 168.0,
+      "state": "sampling",
+      "core_temp_c": 63.98,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 169.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 170.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 171.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 172.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 173.0,
+      "state": "sampling",
+      "core_temp_c": 63.98,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 174.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 175.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 176.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 177.0,
+      "state": "sampling",
+      "core_temp_c": 63.73,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 178.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    },
+    {
+      "t_s": 179.0,
+      "state": "sampling",
+      "core_temp_c": 63.85,
+      "diag_status": "0x0000"
+    }
+  ],
+  "recorded_with": "Modeling/livox_mid360s/tools/recording/record.py"
+}
