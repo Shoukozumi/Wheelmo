@@ -1,0 +1,13 @@
+[project]
+name = "occupant"
+version = "0.1.0"
+description = "Seated wheelchair-occupant mannequins (geometry, mass properties, USD) posed on the Staxi"
+requires-python = ">=3.10"
+# numpy, scipy, trimesh (+ rtree for the fit report); pxr (usd-core) to write USD. All are in the
+# Simulations/ environment.
+dependencies = ["numpy", "scipy", "trimesh", "rtree"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = ["-p", "no:dash"]

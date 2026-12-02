@@ -1,0 +1,222 @@
+{
+  "preset": "obese_180cm_181kg",
+  "description": "obese_180cm_181kg: seated mannequin, 181.4 kg (400 lb), 180 cm, BMI 56, on the Staxi seat (top z 0.561 m, backrest 20.6 deg)",
+  "mass_kg": 181.436948,
+  "com_m": [
+    0.17249557291248183,
+    -8.872632633274215e-18,
+    0.8162600951703023
+  ],
+  "inertia_kg_m2": [
+    [
+      13.886045855784193,
+      -4.3182166042862735e-05,
+      6.472779512000709
+    ],
+    [
+      -4.3182166042862735e-05,
+      17.41499214909076,
+      5.719893048788949e-11
+    ],
+    [
+      6.472779512000709,
+      5.719893048788949e-11,
+      12.770007370926873
+    ]
+  ],
+  "principal_moments": [
+    6.831238169290029,
+    17.414992148751164,
+    19.82481505776064
+  ],
+  "segments": {
+    "torso": 100.94,
+    "head": 5.61,
+    "neck": 2.61,
+    "thigh_l": 19.05,
+    "shank_l": 6.01,
+    "foot_l": 1.4,
+    "thigh_r": 19.05,
+    "shank_r": 6.01,
+    "foot_r": 1.4,
+    "upper_arm_l": 6.72,
+    "forearm_l": 2.36,
+    "hand_l": 0.6,
+    "upper_arm_r": 6.72,
+    "forearm_r": 2.36,
+    "hand_r": 0.6
+  },
+  "landmarks": {
+    "head_top": [
+      -0.0963,
+      0.0,
+      1.4652
+    ],
+    "hip_l": [
+      0.1695,
+      0.095,
+      0.676
+    ],
+    "knee_l": [
+      0.5789,
+      0.1649,
+      0.6542
+    ],
+    "ankle_l": [
+      0.6504,
+      0.0795,
+      0.2383
+    ],
+    "shoulder_l": [
+      -0.0555,
+      0.2606,
+      1.1352
+    ],
+    "elbow_l": [
+      0.1299,
+      0.3665,
+      0.9245
+    ],
+    "wrist_l": [
+      0.3727,
+      0.2573,
+      0.8517
+    ]
+  },
+  "colliders": [
+    {
+      "name": "buttocks",
+      "kind": "box",
+      "size": [
+        0.32232488743809384,
+        0.45199999999999996,
+        0.07
+      ],
+      "touches": "seat"
+    },
+    {
+      "name": "thigh_l",
+      "kind": "capsule",
+      "size": [
+        0.08,
+        0.2568805276148271
+      ],
+      "touches": "seat front"
+    },
+    {
+      "name": "thigh_r",
+      "kind": "capsule",
+      "size": [
+        0.08,
+        0.2568805276148271
+      ],
+      "touches": "seat front"
+    },
+    {
+      "name": "back",
+      "kind": "box",
+      "size": [
+        0.04,
+        0.41600000000000004,
+        0.30098705681993726
+      ],
+      "touches": "backrest"
+    },
+    {
+      "name": "foot_l",
+      "kind": "box",
+      "size": [
+        0.23199999999999998,
+        0.116,
+        0.03
+      ],
+      "touches": "footplate"
+    },
+    {
+      "name": "foot_r",
+      "kind": "box",
+      "size": [
+        0.23199999999999998,
+        0.116,
+        0.03
+      ],
+      "touches": "footplate"
+    }
+  ],
+  "clearance_m": 0.004,
+  "friction": 0.55,
+  "fit": {
+    "colliders": [
+      {
+        "name": "buttocks",
+        "touches": "seat",
+        "gap_mm": 4.0000000000000036,
+        "penetrates": false
+      },
+      {
+        "name": "thigh_l",
+        "touches": "seat front",
+        "gap_mm": 4.020416711028818,
+        "penetrates": false
+      },
+      {
+        "name": "thigh_r",
+        "touches": "seat front",
+        "gap_mm": 4.013514810851104,
+        "penetrates": false
+      },
+      {
+        "name": "back",
+        "touches": "backrest",
+        "gap_mm": 3.999999999999961,
+        "penetrates": false
+      },
+      {
+        "name": "foot_l",
+        "touches": "footplate",
+        "gap_mm": 3.4497436053953257,
+        "penetrates": false
+      },
+      {
+        "name": "foot_r",
+        "touches": "footplate",
+        "gap_mm": 3.7889731362231296,
+        "penetrates": false
+      }
+    ],
+    "overlaps": [
+      {
+        "segment": "thigh_l",
+        "chair": "seat cushion",
+        "depth_mm": 12.380785356572943
+      },
+      {
+        "segment": "thigh_r",
+        "chair": "seat cushion",
+        "depth_mm": 12.210884672346655
+      },
+      {
+        "segment": "torso",
+        "chair": "armrest",
+        "depth_mm": 5.437212909441568
+      },
+      {
+        "segment": "torso",
+        "chair": "backrest",
+        "depth_mm": 4.2883283245969785
+      }
+    ]
+  },
+  "visual_bounds_m": [
+    [
+      -0.2089839928442766,
+      -0.42985280377664653,
+      0.14700713109819546
+    ],
+    [
+      0.8524628310754505,
+      0.4298528037766466,
+      1.46523186453638
+    ]
+  ]
+}
