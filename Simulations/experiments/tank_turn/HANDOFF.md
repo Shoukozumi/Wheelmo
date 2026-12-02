@@ -17,7 +17,7 @@ chair's long front overhang.
 - **Wheelmo**: an autonomy kit for the **standard Staxi medical wheelchair** (attendant-pushed, stacks
   rather than folds). Repo `~/Development/Wheelmo` (git; the user commits themselves, never commit unless asked):
   - `Modeling/`: the Staxi CAD, rebuilt from a phone scan with build123d (93.9% of the scan within 12 mm).
-    `Modeling/README.md` is the full documentation (dimensions, how each part was measured, known estimates).
+    `Modeling/staxi/README.md` is the full documentation (dimensions, how each part was measured, known estimates).
   - `Simulations/`: Isaac Lab 3.0 experiments, one folder each under `experiments/` (layout rules in
     `Simulations/README.md`). `experiments/corridor/` is a working demo with a *placeholder* power chair (not
     the Staxi). `tank_turn/` and `lidar_placement/` are planned.
@@ -126,7 +126,7 @@ chair's long front overhang.
 
 ## Open items elsewhere (not part of this task)
 
-- `Modeling/README.md` → "Known estimates" and "Not resolved": unexplained plate inside the left rear wheel;
+- `Modeling/staxi/README.md` → "Known estimates" and "Not resolved": unexplained plate inside the left rear wheel;
   rod-to-brake-bar linkage (13 mm lift estimated); footrest bend measured 66° (user said 90°); seat rail
   section hidden under the cushion; stacking pitch 462 mm in sim, not yet checked on real chairs.
 - `Modeling/staxi/out/staxi_wheelchair_final.step` is an older manual copy; `staxi_wheelchair.step` is

@@ -82,6 +82,9 @@ twist into wheel speeds.
 
 ## Known gaps (it is preliminary)
 
+- **Not our LiDAR.** This is a generic Ouster-like grid (±45° vertical). Our sensor is the Livox Mid-360S
+  (−7° to +52°), which from the same 1.5 m mast first sees the floor about 12 m away, not 1.5 m. Its twin is
+  `../../../Modeling/livox_mid360s/`; swap it in before trusting any near-field result from this demo.
 - **LiDAR blind spot.** From a 1.5 m mast, low obstacles (a 0.45 m bench) drop out of view within ~1 m of the
   chair. The baseline planner only copes because it remembers what it saw earlier. Decide the real mount early,
   then set it in `WheelchairSpec`.

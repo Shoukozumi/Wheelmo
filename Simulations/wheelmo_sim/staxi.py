@@ -65,11 +65,21 @@ def spawn_staxi(prim_path: str, cfg: StaxiSpawnerCfg, *args, **kwargs):
         mat = stage.GetPrimAtPath(material)
         mat.AddAppliedSchema("NewtonMaterialAPI")
         mat.CreateAttribute("newton:torsionalFriction", Sdf.ValueTypeNames.Float).Set(cfg.tyre_torsional_friction)
+    frame_material = None
+    if cfg.frame_friction is not None:
+        frame_material = f"{prim.GetPath()}/PhysicsMaterials/frame"
+        frame = sim_utils.RigidBodyMaterialCfg(static_friction=cfg.frame_friction, dynamic_friction=cfg.frame_friction,
+                                               restitution=0.0)
+        frame.func(frame_material, frame)
     for p in Usd.PrimRange(prim):
-        if p.HasAPI(UsdPhysics.CollisionAPI) and WHEEL_LINK.search(p.GetParent().GetName()):
+        if not p.HasAPI(UsdPhysics.CollisionAPI):
+            continue
+        if WHEEL_LINK.search(p.GetParent().GetName()):
             sim_utils.bind_physics_material(str(p.GetPath()), material)
             if cfg.tyre_torsional_friction is not None:
                 p.CreateAttribute("mjc:condim", Sdf.ValueTypeNames.Int).Set(4)
+        elif frame_material is not None:
+            sim_utils.bind_physics_material(str(p.GetPath()), frame_material)
     return prim
 
 
@@ -86,11 +96,16 @@ class StaxiSpawnerCfg(sim_utils.UsdFileCfg):
     tyre_torsional_friction: float | None = None
     """Extra resistance to twisting on the spot [m] (torque = this x normal force; Newton's default is 0.005).
     None = off: the cylinder tyres' line contact already resists twisting."""
+    frame_friction: float | None = None
+    """Friction of every non-wheel collider (frame, cushion, armrests, footrests), e.g. for an occupant sitting on
+    it. None = Newton's default (1.0); MuJoCo takes the larger of the two surfaces' values, so set this whenever
+    something rests on the chair."""
 
 
 def staxi_cfg(prim_path: str = "{ENV_REGEX_NS}/Staxi", tyre_friction: float = 0.5,
               tyre_static_friction: float | None = None, tyre_torsional_friction: float | None = None,
-              motor: MotorCfg | None = None, pos: tuple[float, float, float] = (0.0, 0.0, 0.004)) -> ArticulationCfg:
+              motor: MotorCfg | None = None, pos: tuple[float, float, float] = (0.0, 0.0, 0.004),
+              frame_friction: float | None = None) -> ArticulationCfg:
     """Articulation config for the Staxi. With ``motor`` the rear wheels are torque-driven (set efforts each
     physics step); without, every joint is passive (brake bar zip-tied, so the rear wheels turn freely)."""
     passive_rear = ["rear_wheel_.*"] if motor is None else []
@@ -112,6 +127,7 @@ def staxi_cfg(prim_path: str = "{ENV_REGEX_NS}/Staxi", tyre_friction: float = 0.
             tyre_friction=tyre_friction,
             tyre_static_friction=tyre_static_friction,
             tyre_torsional_friction=tyre_torsional_friction,
+            frame_friction=frame_friction,
             articulation_props=[
                 PhysxArticulationCfg(enabled_self_collisions=False, solver_position_iteration_count=8,
                                      solver_velocity_iteration_count=1, sleep_threshold=0.0),

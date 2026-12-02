@@ -31,7 +31,7 @@ experiments share most of their code (the chair, floors and walls, the run loop,
 - **Shared code goes in `wheelmo_sim/`** once a second experiment needs it; until then keep it in the
   experiment's folder.
 - **The Staxi chair** comes from the CAD project: `../Modeling/staxi/out/usd/` (built by
-  `Modeling/staxi/build.py` then `Modeling/staxi/make_usd.sh`, see `../Modeling/README.md`). Experiments load
+  `Modeling/staxi/build.py` then `Modeling/staxi/make_usd.sh`, see `../Modeling/staxi/README.md`). Experiments load
   that USD; they never copy it, so a CAD update reaches every experiment after one `make_usd.sh`.
 - Record each experiment's assumptions (friction, masses, motor limits) in its README next to its results.
 
