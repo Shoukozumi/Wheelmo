@@ -1,8 +1,8 @@
-# Modeling: Staxi wheelchair CAD and simulation model
+# Staxi wheelchair: CAD and simulation model
 
 A clean, parametric, simulatable model of the **standard Staxi medical wheelchair** (not the airport
 chair), rebuilt from a phone scan. The Staxi is the platform for the Wheelmo autonomy kit, so this model is
-what the kit, the sensor-placement study (`../sensor_placement_strategy.md`) and `../Simulations` build on.
+what the kit, the sensor-placement study (`../../sensor_placement_strategy.md`) and `../../Simulations` build on.
 
 The model exists as code (build123d), and every output is generated from it:
 - articulated **URDF** + meshes, for PyBullet and Isaac Lab;
@@ -23,7 +23,7 @@ Status (2026-11-23):
 ## Quick start
 
 ```bash
-# one-time: Python environment for the CAD tools (Python 3.10 tested)
+# one-time, from Modeling/: Python environment for the CAD tools (Python 3.10 tested)
 python3 -m venv ~/.venvs/wheelchair && ~/.venvs/wheelchair/bin/pip install -r requirements.txt
 
 cd staxi
@@ -43,35 +43,35 @@ bash run_hallway.sh --viz viser                    # Isaac Lab hallway demo, bro
 
 | Path | What |
 |---|---|
-| `requirements.txt` | Python packages for the CAD tools |
-| `.vscode/settings.json` | VS Code: Python interpreter = the venv above; OCP viewer in orbit mode |
-| `docs/OCP_CAD_VIEWER_SHORTCUTS.md` | mouse and keyboard cheat sheet for the OCP CAD Viewer |
-| `staxi/params.py` | **every dimension**, each tagged `[scan]` (measured on the scan), `[spec]` (Staxi published spec), `[user]` (from someone who has the chair) or `[est]` (estimate) |
-| `staxi/model.py` | build123d parts, collision primitives, joints |
-| `staxi/build.py` | writes everything in `out/` |
-| `staxi/out/staxi_wheelchair.urdf` + `out/meshes/` | articulated model, metres |
-| `staxi/out/staxi_wheelchair.step` | CAD assembly, mm (one compound for now; named parts are a to-do) |
-| `staxi/out/assembly_mm.stl` | quick-look mesh (Windows "3D Viewer") |
-| `staxi/out/overlay_scan_pose_mm.stl` | the CAD posed like the scan, used by `deviation.py` |
-| `staxi/out/usd/` | USD for Isaac Lab, made by `make_usd.sh` (not in git) |
-| `staxi/sim_check.py` | PyBullet test: settle, push, turn, tip back onto the anti-tip wheels, armrests |
-| `staxi/isaac_hallway.py` | Isaac Lab demo: push the chair down a hallway, or drag it yourself |
-| `staxi/make_usd.sh` | URDF -> USD (clears the old copy; Isaac's importer never overwrites) |
-| `staxi/run_hallway.sh` | runs `isaac_hallway.py` in the Isaac Lab environment, from any folder |
-| `staxi/isaac_stack.py`, `staxi/run_stack.sh` | Isaac Lab stacking test: push N chairs into each other and measure how far they nest |
-| `staxi/isaac_common.py` | the chair's Isaac Lab articulation config (passive joints, rubber tyres), shared by both scenes |
-| `staxi/view.py` | live 3D view in VS Code (OCP CAD Viewer) |
-| `staxi/clean_scan.py` | raw scan OBJ -> floor removed, aligned STL |
-| `staxi/scan_tools.py` | scan -> model frame (scale, axes), point-splat renderer |
-| `staxi/blueprint.py` | orthographic scan views with a mm grid, optional CAD overlay |
-| `staxi/skeleton.py`, `staxi/tube_paths.py` | 3D skeleton of the scan -> tube centrelines (used to place the frame tubes) |
-| `staxi/deviation.py`, `staxi/review_render.py` | scan-vs-CAD heat map, CAD renders |
-| `staxi/review_caster.py` | front-caster close-up: the CAD next to the scan coloured by distance to it |
-| `staxi/review_footrest.py` | footrest close-up: the CAD next to the scan coloured by distance to it |
-| `staxi/review_rear.py` | rear wheel + parking brake close-up: CAD, scan coloured by distance, CAD with the brake squeezed; optionally a CAD close-up of the latch (cog + pawl) |
-| `staxi/scan/` | raw scan and cleaned STL (not in git, see `staxi/scan/README.md`) |
-| `staxi/data/` | caches rebuilt from the scan (not in git) |
-| `staxi/review/` | review images from each iteration (below) |
+| `../requirements.txt` | Python packages for the CAD tools (shared by every component in `Modeling/`) |
+| `../.vscode/settings.json` | VS Code: Python interpreter = the venv above; OCP viewer in orbit mode |
+| `../docs/OCP_CAD_VIEWER_SHORTCUTS.md` | mouse and keyboard cheat sheet for the OCP CAD Viewer |
+| `params.py` | **every dimension**, each tagged `[scan]` (measured on the scan), `[spec]` (Staxi published spec), `[user]` (from someone who has the chair) or `[est]` (estimate) |
+| `model.py` | build123d parts, collision primitives, joints |
+| `build.py` | writes everything in `out/` |
+| `out/staxi_wheelchair.urdf` + `out/meshes/` | articulated model, metres |
+| `out/staxi_wheelchair.step` | CAD assembly, mm (one compound for now; named parts are a to-do) |
+| `out/assembly_mm.stl` | quick-look mesh (Windows "3D Viewer") |
+| `out/overlay_scan_pose_mm.stl` | the CAD posed like the scan, used by `deviation.py` |
+| `out/usd/` | USD for Isaac Lab, made by `make_usd.sh` (not in git) |
+| `sim_check.py` | PyBullet test: settle, push, turn, tip back onto the anti-tip wheels, armrests |
+| `isaac_hallway.py` | Isaac Lab demo: push the chair down a hallway, or drag it yourself |
+| `make_usd.sh` | URDF -> USD (clears the old copy; Isaac's importer never overwrites) |
+| `run_hallway.sh` | runs `isaac_hallway.py` in the Isaac Lab environment, from any folder |
+| `isaac_stack.py`, `run_stack.sh` | Isaac Lab stacking test: push N chairs into each other and measure how far they nest |
+| `isaac_common.py` | the chair's Isaac Lab articulation config (passive joints, rubber tyres), shared by both scenes |
+| `view.py` | live 3D view in VS Code (OCP CAD Viewer) |
+| `clean_scan.py` | raw scan OBJ -> floor removed, aligned STL |
+| `scan_tools.py` | scan -> model frame (scale, axes), point-splat renderer |
+| `blueprint.py` | orthographic scan views with a mm grid, optional CAD overlay |
+| `skeleton.py`, `tube_paths.py` | 3D skeleton of the scan -> tube centrelines (used to place the frame tubes) |
+| `deviation.py`, `review_render.py` | scan-vs-CAD heat map, CAD renders |
+| `review_caster.py` | front-caster close-up: the CAD next to the scan coloured by distance to it |
+| `review_footrest.py` | footrest close-up: the CAD next to the scan coloured by distance to it |
+| `review_rear.py` | rear wheel + parking brake close-up: CAD, scan coloured by distance, CAD with the brake squeezed; optionally a CAD close-up of the latch (cog + pawl) |
+| `scan/` | raw scan and cleaned STL (not in git, see `scan/README.md`) |
+| `data/` | caches rebuilt from the scan (not in git) |
+| `review/` | review images from each iteration (below) |
 
 ## The chair (facts from the people who have it)
 
@@ -138,7 +138,7 @@ bash run_hallway.sh --viz viser                    # Isaac Lab hallway demo, bro
      metal's mass is spread over its surface, not its volume, since the frame is thin-walled tube.
 7. **Checks:** scan deviation, PyBullet physics, Isaac Lab, and review images for a human to look over.
 
-### Iterations and fixes (review images in `staxi/review/`)
+### Iterations and fixes (review images in `review/`)
 
 | Image | What it shows / what changed |
 |---|---|
@@ -357,15 +357,15 @@ the folder you're in. The two launcher scripts point it at that one instead (`uv
 can run them from anywhere. Set `ISAACLAB=/other/path` if Isaac Lab moves.
 
 ```bash
-cd ~/Development/Wheelmo/Modeling
-bash staxi/make_usd.sh                                   # after every build.py
+cd ~/Development/Wheelmo/Modeling/staxi
+bash make_usd.sh                                   # after every build.py
 # an "attendant" pushes it down a hallway; watch in a browser at http://localhost:8080
-bash staxi/run_hallway.sh --viz viser
+bash run_hallway.sh --viz viser
 # push it yourself: desktop window, right-click and drag any part of the chair
-bash staxi/run_hallway.sh --viz newton_gl --interactive
+bash run_hallway.sh --viz newton_gl --interactive
 ```
 
-`../Simulations` has its own uv environment, also with Isaac Lab 3.0. It can run the hallway with the Newton
+`../../Simulations` has its own uv environment, also with Isaac Lab 3.0. It can run the hallway with the Newton
 GL window too, but it has neither Viser nor the URDF importer, so conversion still goes through the
 checkout above.
 
@@ -378,8 +378,8 @@ Options:
 ### Stacking test
 
 ```bash
-bash staxi/run_stack.sh --viz newton_gl --hold        # 10 chairs, desktop window, stays open at the end
-bash staxi/run_stack.sh --chairs 2 --fast             # headless, two chairs
+bash run_stack.sh --viz newton_gl --hold        # 10 chairs, desktop window, stays open at the end
+bash run_stack.sh --chairs 2 --fast             # headless, two chairs
 ```
 
 How it works:
@@ -483,7 +483,7 @@ What we learned getting it running:
 
 ## Using the model elsewhere
 
-- **`../Simulations`:** import `staxi/out/staxi_wheelchair.urdf` (+ `out/meshes/`), or the USD from
+- **`../../Simulations`:** import `out/staxi_wheelchair.urdf` (+ `out/meshes/`), or the USD from
   `make_usd.sh`. The plan is for the Staxi to replace the placeholder power chair there, with the drive kit
   and sensors added. When you do:
   - Copy the passive joint settings and the rubber-tyre material from `isaac_hallway.py`.
@@ -498,10 +498,10 @@ What we learned getting it running:
 
 - STEP export as an assembly with named parts, plus separate STEPs for the parts the kit attaches to.
 - Write tyre friction and joint damping into the USD.
-- ~~Bring the Staxi into `../Simulations`, with drive-kit and occupant placeholders.~~ Done (2026-11-28):
-  `../Simulations/wheelmo_sim/staxi.py` (driven rear wheels, occupant, tyre friction), first used by
-  `../Simulations/experiments/tank_turn/`.
-- Sensor-placement study: see `../sensor_placement_strategy.md`.
+- ~~Bring the Staxi into `../../Simulations`, with drive-kit and occupant placeholders.~~ Done (2026-11-28):
+  `../../Simulations/wheelmo_sim/staxi.py` (driven rear wheels, occupant, tyre friction), first used by
+  `../../Simulations/experiments/tank_turn/`.
+- Sensor-placement study: see `../../sensor_placement_strategy.md`.
 - Optional: sample real colours from the scan texture; measure the known estimates above.
 - Rear wheels: confirm or model the plate-like material inside the left wheel, and the rod-to-brake-bar
   linkage at the hinge (see **Rear wheels and parking brake → Not resolved**).

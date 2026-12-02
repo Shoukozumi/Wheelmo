@@ -1,7 +1,7 @@
 __pycache__/
 
 # Raw phone scan: model.obj is 188 MB (over GitHub's 100 MB file limit) and the cleaned STL 53 MB.
-# Keep them out of git; share via Git LFS or a shared drive. See README.md "Scan files".
+# Keep them out of git; share via Git LFS or a shared drive. See staxi/README.md "Using the model elsewhere" and staxi/scan/README.md.
 staxi/scan/*
 !staxi/scan/README.md
 
