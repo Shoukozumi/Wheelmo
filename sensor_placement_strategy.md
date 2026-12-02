@@ -9,17 +9,19 @@ clamping anything on the real chair. Started 2026-11-23. Status: plan, nothing b
   parametric CAD. Wheelmo is an **add-on autonomy kit**: drive kit + sensors bolted or clamped onto the
   existing Staxi. The Staxi frame itself is not modified.
 - **Sensors:**
-  - 1 × **Livox Mid-360** LiDAR. Mount not decided.
+  - 1 × **Livox Mid-360S** LiDAR (not the older Mid-360). Mount not decided.
   - 2 × 1080p RGB cameras. Cheap Arducams for now; the final model and lens are to be decided.
 - **Sim code:** `Simulations/` (`wheelmo_sim`). Isaac Lab 3.0 without the Isaac Sim app: Newton physics,
   Warp ray-cast LiDAR, Newton Warp camera renderer. All of it runs in WSL2. Its current chair is a placeholder
   (a generic power chair) and will be replaced by the Staxi.
-- **Staxi CAD:** `Modeling/staxi/` in this repo (overview: `Modeling/README.md`).
+- **Staxi CAD:** `Modeling/staxi/` in this repo (overview: `Modeling/staxi/README.md`).
   - `params.py`: every dimension and tube centreline.
   - `out/`: STEP, URDF, meshes and the Isaac USD.
 
   Frame: X forward, Y left, Z up, mm in CAD / m in URDF. Origin on the floor, midway between the rear wheels,
   under the axle.
+- **LiDAR twin:** `Modeling/livox_mid360s/`: the Mid-360S as an Isaac Lab sensor (real scan pattern, blind
+  zone, noise, which body blocked each ray). Specs and sources in its README.
 
 ### Staxi landmarks that matter for mounting (from the CAD)
 
@@ -38,16 +40,17 @@ clamping anything on the real chair. Started 2026-11-23. Status: plan, nothing b
 Moving or in-use parts a mount must not block: the **flip-up armrests**, the **push handle**, the **brake
 squeeze bar** (zip-tied in our model), and possibly **stacking** (see open questions).
 
-### Livox Mid-360 facts that drive the design (check against the datasheet)
+### Livox Mid-360S facts that drive the design (checked against the datasheet: `Modeling/livox_mid360s/`)
 
 - FOV: **360° horizontal × −7° to +52° vertical**, so it looks mostly *up*.
 - Non-repetitive scan pattern: each frame is sparse, and coverage fills in over time.
 - About 200k points/s, so about 20k points per 10 Hz frame.
 - Minimum range about 0.1 m.
 - Built-in IMU.
-- Isaac Lab has **no Livox pattern** (it ships only grid, pinhole, Bpearl and generic spinning LiDAR), so we
-  need a custom ray pattern. Start with random directions inside the FOV, about 20k per frame, re-drawn each
-  frame. Swap in Livox's real pattern if we can get it.
+- Isaac Lab has **no Livox pattern**, so the twin (`Modeling/livox_mid360s/`) streams Livox's official scan table
+  through Isaac Lab's Newton ray caster. No Mid-360S table exists; it uses the Mid-360's, which Livox's own
+  description of the S says should match. A recording of our unit will confirm it.
+- The FOV's lower edge fills in slowly: after 1 s much of the −7° to −4° band still has gaps.
 
 How far from the sensor the floor and a low obstacle first become visible, from the FOV alone (flat floor, no
 occlusion):
@@ -58,7 +61,7 @@ occlusion):
 | Upside-down, 1.5 m mast (−52°..+7°) | 1.2 m | 0.8 m |
 | Upright, low at 0.35 m | 2.9 m | always visible |
 
-An upright Mid-360 mounted high is nearly blind near the floor. The mount orientation matters as much as the
+An upright Mid-360S mounted high is nearly blind near the floor. The mount orientation matters as much as the
 location.
 
 ## Method: screen fast, then validate by driving
@@ -68,7 +71,7 @@ location.
 1. **Candidate mounts.**
    - Sample points every few cm along every Staxi tube (centrelines in `params.py`).
    - At each point, try short bracket offsets (0–15 cm) and, separately, masts of a few heights.
-   - Orientations: Mid-360 upright / upside-down / tilted (0–45° in steps); cameras yaw and pitch on a grid.
+   - Orientations: Mid-360S upright / upside-down / tilted (0–45° in steps); cameras yaw and pitch on a grid.
    - Camera pairs: front + rear, two forward-facing (stereo-like), front + side.
 2. **Scene.**
    - The Staxi (visual meshes).
@@ -76,7 +79,7 @@ location.
      enough for occlusion.
    - A **drive kit / battery placeholder** box, until its design is known.
 3. **Ray casting** on the GPU with Warp (already in the `Simulations` environment):
-   - Mid-360 pattern accumulated over 0.1 s (one frame) and over 1 s.
+   - Mid-360S pattern accumulated over 0.1 s (one frame) and over 1 s.
    - Camera frusta at the Arducam FOV plus a few alternative lenses (e.g. 70°, 100°, 120° horizontal).
 4. **Test targets** placed around the chair: floor grid, low obstacles (0.15 m, 0.45 m), people (legs and
    torso), overhangs (table edge 0.75 m, shelf 1.2 m), drop-offs (stair edge, curb).
@@ -97,7 +100,7 @@ location.
 ### Stage 3: real-world check
 
 - Mount the best setup on a real Staxi.
-- Record Mid-360 and camera data around known targets: boxes at measured distances, a stair edge, a person.
+- Record Mid-360S and camera data around known targets: boxes at measured distances, a stair edge, a person.
 - Compare point counts and blind zones with the sim, and correct the sim (e.g. reflectivity, dropouts).
 
 ## Metrics
@@ -129,7 +132,7 @@ location.
 - Exposure to knocks (doorframes, hands).
 - Occupant comfort, and how much the kit gets in the way.
 
-## Starting hypotheses for the Mid-360 (to be confirmed or killed by Stage 1)
+## Starting hypotheses for the Mid-360S (to be confirmed or killed by Stage 1)
 
 | Family | Pros | Cons |
 |---|---|---|
@@ -169,8 +172,11 @@ floor close in but get blocked by feet. High mounts see over the feet but leave 
 
 ## Next steps
 
-1. Staxi + seated occupant + drive-kit placeholder as a ray-casting scene.
-2. Mid-360 pattern (random within FOV, 20k rays per frame), plus camera frusta.
+1. Staxi + seated occupant + drive-kit placeholder as a ray-casting scene. Occupant done (2026-11-28):
+   `Modeling/occupant/` (400 lb, 180 cm; elbows 9 cm past each side of the chair). Still to do: the small and
+   average occupants, the drive-kit placeholder.
+2. ~~Mid-360S pattern~~ Done (2026-11-28): `Modeling/livox_mid360s/` (Livox's real pattern, 20k rays per frame).
+   Still to do: camera frusta.
 3. Candidate mount generator from the tube centrelines.
 4. Stage 1 metrics, heatmaps and shortlist.
 5. Swap the Staxi into `wheelmo_sim` as the robot (drive kit on the rear wheels as a placeholder), then Stage 2.
