@@ -7,8 +7,9 @@ and outputs ready for other work (`../Simulations`, CAD, bracket design).
 | Folder | Real part | Outputs | Status |
 |---|---|---|---|
 | [`staxi/`](staxi/README.md) | Standard Staxi medical wheelchair, rebuilt from a phone scan | URDF + USD (Isaac Lab, PyBullet), STEP, STL | 93.9 % of the scan within 12 mm; physics checks pass |
-| [`livox_mid360s/`](livox_mid360s/README.md) | Livox **Mid-360S** LiDAR (not the Mid-360) | Isaac Lab 3.0 sensor (Newton), specs, scan pattern, housing + FOV meshes | 13/13 Isaac Lab checks pass; recording of our unit pending |
+| [`livox_mid360s/`](livox_mid360s/README.md) | Livox **Mid-360S** LiDAR (not the Mid-360) | Isaac Lab 3.0 sensor (Newton), specs, scan pattern, housing + FOV meshes, recorder for the real unit | 14/14 Isaac Lab checks pass; replays the pattern recorded from our unit |
 | [`occupant/`](occupant/README.md) | Seated occupant: a 400 lb, 180 cm man (BMI 56) on the Staxi | USD rigid body (outline + mass distribution), mesh | the Staxi holds him without a seatbelt in every realistic scenario |
+| [`staxi_kit/`](staxi_kit/README.md) | The Staxi with the Wheelmo kit: for now the LiDAR mount (pole on the right push handle, Mid-360S upside down at 1.60 m) | STEP (named parts), STL, renders | 8/8 fit checks pass (brake bar, occupant, stacking, height) |
 
 Shared by all folders:
 - `requirements.txt`: the CAD environment (`~/.venvs/wheelchair`, Python 3.10) for the build tools:
