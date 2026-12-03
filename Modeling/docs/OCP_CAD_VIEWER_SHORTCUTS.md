@@ -13,6 +13,14 @@ For the VS Code **OCP CAD Viewer** extension (v4.3.0). Press `h` inside the view
    ~/.venvs/wheelchair/bin/python view.py --scan-pose     # pose as scanned (bar unsqueezed, casters turned)
    ```
 
+   With the Wheelmo kit (the LiDAR pole mount), from the `Modeling/staxi_kit` folder:
+
+   ```bash
+   ~/.venvs/wheelchair/bin/python view_kit.py               # chair + mount + Livox sensor (brake bar squeezed)
+   ~/.venvs/wheelchair/bin/python view_kit.py --occupant    # ... with the 400 lb occupant seated
+   ~/.venvs/wheelchair/bin/python view_kit.py --parked      # brake bar released
+   ```
+
 Model axes: **X** forward, **Y** to the chair's left, **Z** up; units are mm. Press `A` to show the axes.
 
 ## Rotation mode
