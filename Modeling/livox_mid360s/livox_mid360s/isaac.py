@@ -328,6 +328,21 @@ class LivoxMid360S(NewtonRaycastSensor):
         wp.copy(self._shape_reflectivity, wp.array(values, dtype=wp.float32, device=self._device))
         return len(hits)
 
+    def set_mounts(self, pos, quat, env_ids=None) -> None:
+        """Give each environment its own mount, so one scene can try N candidate mounts at once.
+
+        ``pos`` (M, 3) [m] and ``quat`` (M, 4) x, y, z, w: the sensor frame's pose in the link's frame, like
+        ``cfg.offset``; for ``env_ids`` (default: all N environments). Call after the simulation has started; it
+        takes effect at the next update (the offsets are written in place, so captured graphs pick them up).
+        """
+        pos_t = wp.to_torch(self._offset_pos_wp)
+        quat_t = wp.to_torch(self._offset_quat_wp)
+        ids = slice(None) if env_ids is None else torch.as_tensor(env_ids, dtype=torch.long, device=pos_t.device)
+        p = torch.as_tensor(pos, dtype=torch.float32, device=pos_t.device).reshape(-1, 3)
+        q = torch.as_tensor(quat, dtype=torch.float32, device=quat_t.device).reshape(-1, 4)
+        pos_t[ids] = p
+        quat_t[ids] = q / q.norm(dim=-1, keepdim=True)
+
     # -------------------------------------------------------------------- initialisation
     def _initialize_pose_tracking(self) -> None:
         super()._initialize_pose_tracking()

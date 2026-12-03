@@ -306,6 +306,21 @@ def run(sim, scene) -> int:
         check(f"floor, {name}", ok, f"nearest floor point {nearest:.2f} m away (geometry says "
               f"{expect:.2f} m), {on_floor.sum()} floor points in {args_cli.seconds:.1f} s")
 
+    # ---- per-environment mounts: raise the upright sensor 0.25 m with set_mounts, check it casts from there -----
+    s = scene["upright"]
+    z0 = float(s.data.pos_w.torch[0, 2])
+    s.set_mounts([[0.0, 0.0, SENSOR_ABOVE_MOUNT + 0.25]], [[0.0, 0.0, 0.0, 1.0]])
+    for _ in range(int(round(0.1 / PHYSICS_DT)) + 1):
+        step(sim, scene)
+    pos = s.data.pos_w.torch[0]
+    d = s.data.ray_distances.torch[0]
+    fin = torch.isfinite(d)
+    span = (s.data.ray_hits_w.torch[0][fin] - pos).norm(dim=-1)
+    z1 = float(pos[2])
+    s.set_mounts([[0.0, 0.0, SENSOR_ABOVE_MOUNT]], [[0.0, 0.0, 0.0, 1.0]])
+    check("per-environment mount", abs(z1 - z0 - 0.25) < 1e-4 and bool(torch.allclose(span, d[fin], atol=1e-3)),
+          f"set_mounts raised the sensor {z1 - z0:.3f} m (asked 0.250); its {int(fin.sum())} hits are cast from there")
+
     # ---- speed ---------------------------------------------------------------------------------------------
     timing = {}
     for name, dt_upd, n in (("upright", 0.1, 50), ("noisy", 0.1, 50), ("stream", PHYSICS_DT, 200)):

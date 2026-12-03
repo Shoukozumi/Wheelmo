@@ -18,7 +18,7 @@ What you get:
   and keep-out checks.
 - **Recording tools** for the real sensor, no ROS or SDK needed (`tools/recording/`).
 
-Status (2026-12-01): 13/13 Isaac Lab checks and 25/25 unit tests pass. The twin now replays 4 s recorded from
+Status (2026-12-02): 14/14 Isaac Lab checks and 25/25 unit tests pass. The twin now replays 4 s recorded from
 our Mid-360S instead of Livox's Mid-360 table: the two fill the view at the same rate, but the table runs the
 other way round, has a slightly smaller FOV and doesn't match the real ray sequence (see **Our unit, measured**).
 
@@ -97,8 +97,10 @@ undocumented. Keep the real unit in normal mode.
   limits stay. Use it for geometry metrics, where noise only adds scatter.
 - **Reflectivity.** `sensor.set_reflectivity(r"/Robot/.*tyre", 0.05)` sets the reflectivity of matching shapes,
   which sets their max range. Nothing indoors is affected at the default 10 % (40 m).
-- **Several sensors or mounts.** Each environment can carry the sensor at the same offset. For different
-  candidate mounts, add one sensor config per mount (they don't see each other) or run separate scenes.
+- **Several sensors or mounts.** Each environment can carry the sensor at its own mount:
+  `sensor.set_mounts(pos, quat)` after the simulation has started, (N, 3) and (N, 4) x, y, z, w in the link's
+  frame. One scene can then try N candidate mounts at once (`Simulations/experiments/lidar_placement/`).
+  Several sensors in one environment don't see each other.
 - **Isaac Lab version.** Pinned to **3.0.0**. The twin relies on the ray caster's internal buffers and the
   captured query graph, which Isaac Lab's `main` branch already changes (PR #8886). After an upgrade, run
   `check_sensor.py` first.
@@ -124,6 +126,7 @@ floor. Results on the RTX 4060 laptop GPU, 2026-12-01, with the recorded pattern
 | Floor, upright | none in the room: geometry says it starts 7.36 m away, beyond the walls |
 | Floor, upside down | nearest floor point 0.77 m (geometry: 0.77 m) |
 | Floor, tilted 30° | nearest floor point 1.34 m (geometry: 1.34 m) |
+| Per-environment mount | `set_mounts` raised the sensor 0.250 m; its 20,000 hits are cast from there |
 | Speed | 0.06–0.08 ms per 20,000-ray frame, 0.07 ms per 1,000-ray streaming step (11-shape scene; the Staxi will cost more) |
 
 The pattern itself (`tests/`): played at 200,000 rays/s, the recorded pattern covers 20 / 48 / 65 / 84 % of the FOV
