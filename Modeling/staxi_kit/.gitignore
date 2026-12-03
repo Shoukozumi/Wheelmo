@@ -1,0 +1,3 @@
+__pycache__/
+# meshes for quick looks: build_kit.py rebuilds them in a minute (the STEPs and kit.json stay in git)
+out/*.stl
