@@ -13,7 +13,7 @@ Simulations/
   experiments/
     corridor/                 placeholder power chair + LiDAR + 2 cameras in a cluttered corridor (working)
     tank_turn/                Staxi with direct-drive rear wheels: spin-in-place, turning radius, square course (working)
-    lidar_placement/          where to mount the LiDAR on the Staxi (planned)
+    lidar_placement/          where to mount the LiDAR on the Staxi: search over 4,320 pole mounts (working)
 ```
 
 Why one environment and not one per experiment: an Isaac Lab environment is ~5 GB and slow to install, and the

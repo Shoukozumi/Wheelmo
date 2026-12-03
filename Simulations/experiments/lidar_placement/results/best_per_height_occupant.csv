@@ -1,0 +1,145 @@
+speed,family,height,best_score,any_feasible
+1.0 m/s,"right, upright",1.1,0.789,False
+1.0 m/s,"right, upright",1.15,0.837,False
+1.0 m/s,"right, upright",1.2,0.879,False
+1.0 m/s,"right, upright",1.25,0.899,True
+1.0 m/s,"right, upright",1.3,0.938,True
+1.0 m/s,"right, upright",1.35,0.956,True
+1.0 m/s,"right, upright",1.4,0.987,True
+1.0 m/s,"right, upright",1.45,0.994,True
+1.0 m/s,"right, upright",1.5,1.011,True
+1.0 m/s,"right, upright",1.55,1.022,True
+1.0 m/s,"right, upright",1.6,1.043,True
+1.0 m/s,"right, upright",1.65,1.049,True
+1.0 m/s,"right, upright",1.7,1.053,True
+1.0 m/s,"right, upright",1.75,1.053,True
+1.0 m/s,"right, upright",1.8,1.053,True
+1.0 m/s,"right, upright",1.85,1.053,True
+1.0 m/s,"right, upright",1.9,1.053,True
+1.0 m/s,"right, upright",1.95,1.053,False
+1.0 m/s,"right, upside down",1.1,0.867,False
+1.0 m/s,"right, upside down",1.15,0.905,False
+1.0 m/s,"right, upside down",1.2,0.939,False
+1.0 m/s,"right, upside down",1.25,0.961,False
+1.0 m/s,"right, upside down",1.3,0.969,False
+1.0 m/s,"right, upside down",1.35,0.991,True
+1.0 m/s,"right, upside down",1.4,1.011,True
+1.0 m/s,"right, upside down",1.45,1.018,True
+1.0 m/s,"right, upside down",1.5,1.04,True
+1.0 m/s,"right, upside down",1.55,1.05,True
+1.0 m/s,"right, upside down",1.6,1.053,True
+1.0 m/s,"right, upside down",1.65,1.053,True
+1.0 m/s,"right, upside down",1.7,1.053,True
+1.0 m/s,"right, upside down",1.75,1.053,True
+1.0 m/s,"right, upside down",1.8,1.053,True
+1.0 m/s,"right, upside down",1.85,1.053,True
+1.0 m/s,"right, upside down",1.9,1.053,False
+1.0 m/s,"right, upside down",1.95,1.053,False
+1.0 m/s,"centre, upright",1.1,0.601,False
+1.0 m/s,"centre, upright",1.15,0.701,False
+1.0 m/s,"centre, upright",1.2,0.801,False
+1.0 m/s,"centre, upright",1.25,0.849,False
+1.0 m/s,"centre, upright",1.3,0.907,False
+1.0 m/s,"centre, upright",1.35,0.931,False
+1.0 m/s,"centre, upright",1.4,0.961,False
+1.0 m/s,"centre, upright",1.45,0.966,False
+1.0 m/s,"centre, upright",1.5,0.986,False
+1.0 m/s,"centre, upright",1.55,0.996,False
+1.0 m/s,"centre, upright",1.6,1.019,False
+1.0 m/s,"centre, upright",1.65,1.022,False
+1.0 m/s,"centre, upright",1.7,1.029,False
+1.0 m/s,"centre, upright",1.75,0.953,False
+1.0 m/s,"centre, upright",1.8,0.949,False
+1.0 m/s,"centre, upright",1.85,0.991,False
+1.0 m/s,"centre, upright",1.9,0.961,False
+1.0 m/s,"centre, upright",1.95,0.924,False
+1.0 m/s,"centre, upside down",1.1,0.675,False
+1.0 m/s,"centre, upside down",1.15,0.782,False
+1.0 m/s,"centre, upside down",1.2,0.85,False
+1.0 m/s,"centre, upside down",1.25,0.909,False
+1.0 m/s,"centre, upside down",1.3,0.938,False
+1.0 m/s,"centre, upside down",1.35,0.979,False
+1.0 m/s,"centre, upside down",1.4,0.982,False
+1.0 m/s,"centre, upside down",1.45,1.0,False
+1.0 m/s,"centre, upside down",1.5,1.012,False
+1.0 m/s,"centre, upside down",1.55,1.022,False
+1.0 m/s,"centre, upside down",1.6,1.02,False
+1.0 m/s,"centre, upside down",1.65,1.024,False
+1.0 m/s,"centre, upside down",1.7,1.026,False
+1.0 m/s,"centre, upside down",1.75,1.013,False
+1.0 m/s,"centre, upside down",1.8,0.984,False
+1.0 m/s,"centre, upside down",1.85,0.955,False
+1.0 m/s,"centre, upside down",1.9,0.948,False
+1.0 m/s,"centre, upside down",1.95,0.997,False
+6 km/h,"right, upright",1.1,0.856,False
+6 km/h,"right, upright",1.15,0.877,False
+6 km/h,"right, upright",1.2,0.913,False
+6 km/h,"right, upright",1.25,0.922,True
+6 km/h,"right, upright",1.3,0.949,True
+6 km/h,"right, upright",1.35,0.964,True
+6 km/h,"right, upright",1.4,0.983,True
+6 km/h,"right, upright",1.45,0.985,True
+6 km/h,"right, upright",1.5,1.002,True
+6 km/h,"right, upright",1.55,0.99,True
+6 km/h,"right, upright",1.6,1.021,True
+6 km/h,"right, upright",1.65,1.018,True
+6 km/h,"right, upright",1.7,1.03,True
+6 km/h,"right, upright",1.75,1.032,True
+6 km/h,"right, upright",1.8,1.037,True
+6 km/h,"right, upright",1.85,1.038,True
+6 km/h,"right, upright",1.9,1.022,True
+6 km/h,"right, upright",1.95,1.024,False
+6 km/h,"right, upside down",1.1,0.912,False
+6 km/h,"right, upside down",1.15,0.93,False
+6 km/h,"right, upside down",1.2,0.961,False
+6 km/h,"right, upside down",1.25,0.968,False
+6 km/h,"right, upside down",1.3,0.975,False
+6 km/h,"right, upside down",1.35,0.988,True
+6 km/h,"right, upside down",1.4,1.012,True
+6 km/h,"right, upside down",1.45,0.999,True
+6 km/h,"right, upside down",1.5,1.017,True
+6 km/h,"right, upside down",1.55,1.039,True
+6 km/h,"right, upside down",1.6,1.033,True
+6 km/h,"right, upside down",1.65,1.042,True
+6 km/h,"right, upside down",1.7,1.05,True
+6 km/h,"right, upside down",1.75,1.052,True
+6 km/h,"right, upside down",1.8,1.051,True
+6 km/h,"right, upside down",1.85,1.053,True
+6 km/h,"right, upside down",1.9,1.053,False
+6 km/h,"right, upside down",1.95,1.053,False
+6 km/h,"centre, upright",1.1,0.73,False
+6 km/h,"centre, upright",1.15,0.782,False
+6 km/h,"centre, upright",1.2,0.837,False
+6 km/h,"centre, upright",1.25,0.862,False
+6 km/h,"centre, upright",1.3,0.909,False
+6 km/h,"centre, upright",1.35,0.914,False
+6 km/h,"centre, upright",1.4,0.932,False
+6 km/h,"centre, upright",1.45,0.924,False
+6 km/h,"centre, upright",1.5,0.945,False
+6 km/h,"centre, upright",1.55,0.961,False
+6 km/h,"centre, upright",1.6,0.966,False
+6 km/h,"centre, upright",1.65,0.969,False
+6 km/h,"centre, upright",1.7,0.949,False
+6 km/h,"centre, upright",1.75,0.818,False
+6 km/h,"centre, upright",1.8,0.821,False
+6 km/h,"centre, upright",1.85,0.847,False
+6 km/h,"centre, upright",1.9,0.839,False
+6 km/h,"centre, upright",1.95,0.817,False
+6 km/h,"centre, upside down",1.1,0.756,False
+6 km/h,"centre, upside down",1.15,0.828,False
+6 km/h,"centre, upside down",1.2,0.861,False
+6 km/h,"centre, upside down",1.25,0.917,False
+6 km/h,"centre, upside down",1.3,0.927,False
+6 km/h,"centre, upside down",1.35,0.947,False
+6 km/h,"centre, upside down",1.4,0.926,False
+6 km/h,"centre, upside down",1.45,0.956,False
+6 km/h,"centre, upside down",1.5,0.967,False
+6 km/h,"centre, upside down",1.55,0.974,False
+6 km/h,"centre, upside down",1.6,0.978,False
+6 km/h,"centre, upside down",1.65,0.984,False
+6 km/h,"centre, upside down",1.7,0.989,False
+6 km/h,"centre, upside down",1.75,0.895,False
+6 km/h,"centre, upside down",1.8,0.851,False
+6 km/h,"centre, upside down",1.85,0.842,False
+6 km/h,"centre, upside down",1.9,0.829,False
+6 km/h,"centre, upside down",1.95,0.869,False

@@ -1,0 +1,495 @@
+{
+ "tag": "empty",
+ "seeds pooled": 3,
+ "scan seconds per candidate": 6.0,
+ "candidates": 4320,
+ "feasible": 2410,
+ "pass_levels": {
+  "low pieces": 0.95,
+  "high pieces": 0.9,
+  "floor": 0.9,
+  "floor gap m": 0.3
+ },
+ "1.0 m/s": {
+  "passing": 563,
+  "robust": 404,
+  "robust_and_tolerant": 99,
+  "lowest": {
+   "name": "right 1.25 m upright pitch +50 roll +0 yaw 180",
+   "height": 1.25,
+   "top_m": 1.2832526833272917,
+   "occupant_clearance_m": 0.10334494579150742,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.1475371718406675,
+   "ring_open": 0.8055555555555556,
+   "rays_on_chair": 0.02586,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0,
+   "front 1.0 m/s": {
+    "floor": 0.912,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 0.945
+   },
+   "front 6 km/h": {
+    "floor": 0.821,
+    "leg": 1.0,
+    "lying person": 0.998,
+    "queue post": 1.0,
+    "table edge": 0.996,
+    "wall fixture": 1.0,
+    "head-height edge": 0.914
+   },
+   "left": {
+    "floor": 0.035,
+    "leg": 0.296,
+    "lying person": 0.144,
+    "queue post": 0.534,
+    "table edge": 0.386,
+    "wall fixture": 0.624,
+    "head-height edge": 0.781
+   },
+   "right": {
+    "floor": 0.142,
+    "leg": 0.288,
+    "lying person": 0.138,
+    "queue post": 0.499,
+    "table edge": 0.375,
+    "wall fixture": 0.583,
+    "head-height edge": 0.71
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.0,
+    "lying person": 0.0,
+    "queue post": 0.0,
+    "table edge": 0.0,
+    "wall fixture": 0.046,
+    "head-height edge": 0.353
+   },
+   "score 1.0 m/s": 1.014,
+   "score 6 km/h": 0.912
+  },
+  "lowest_robust": {
+   "name": "right 1.30 m upright pitch +50 roll +0 yaw 180",
+   "height": 1.3,
+   "top_m": 1.333252683327292,
+   "occupant_clearance_m": 0.1168107728040066,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 0.7777777777777778,
+   "rays_on_chair": 0.0219,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0,
+   "front 1.0 m/s": {
+    "floor": 0.978,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.909,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.104,
+    "leg": 0.288,
+    "lying person": 0.145,
+    "queue post": 0.496,
+    "table edge": 0.357,
+    "wall fixture": 0.577,
+    "head-height edge": 0.715
+   },
+   "right": {
+    "floor": 0.162,
+    "leg": 0.288,
+    "lying person": 0.145,
+    "queue post": 0.47,
+    "table edge": 0.35,
+    "wall fixture": 0.54,
+    "head-height edge": 0.652
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.0,
+    "lying person": 0.0,
+    "queue post": 0.0,
+    "table edge": 0.0,
+    "wall fixture": 0.014,
+    "head-height edge": 0.255
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 1.01
+  },
+  "recommended": {
+   "name": "right 1.30 m upright pitch +45 roll +10 yaw 180",
+   "height": 1.3,
+   "top_m": 1.332374074066257,
+   "occupant_clearance_m": 0.11681692101921404,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 0.8333333333333334,
+   "rays_on_chair": 0.017573333333333333,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0,
+   "front 1.0 m/s": {
+    "floor": 0.973,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.899,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 0.993,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.102,
+    "leg": 0.312,
+    "lying person": 0.176,
+    "queue post": 0.568,
+    "table edge": 0.429,
+    "wall fixture": 0.681,
+    "head-height edge": 0.86
+   },
+   "right": {
+    "floor": 0.081,
+    "leg": 0.208,
+    "lying person": 0.067,
+    "queue post": 0.421,
+    "table edge": 0.296,
+    "wall fixture": 0.521,
+    "head-height edge": 0.683
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.0,
+    "lying person": 0.0,
+    "queue post": 0.0,
+    "table edge": 0.0,
+    "wall fixture": 0.067,
+    "head-height edge": 0.426
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 0.999
+  },
+  "best_overall": {
+   "name": "right 1.35 m inverted pitch +0 roll -10 yaw 0",
+   "height": 1.35,
+   "top_m": 1.4089076042869693,
+   "occupant_clearance_m": 0.11681865838745865,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 1.0,
+   "rays_on_chair": 0.007424166666666667,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.05048916666666667,
+   "front 1.0 m/s": {
+    "floor": 0.97,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.921,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.035,
+    "leg": 0.458,
+    "lying person": 0.402,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "right": {
+    "floor": 0.171,
+    "leg": 0.528,
+    "lying person": 0.688,
+    "queue post": 0.933,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "rear": {
+    "floor": 0.02,
+    "leg": 0.276,
+    "lying person": 0.334,
+    "queue post": 0.89,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 1.023
+  }
+ },
+ "6 km/h": {
+  "passing": 381,
+  "robust": 208,
+  "robust_and_tolerant": 21,
+  "lowest": {
+   "name": "right 1.25 m upright pitch +45 roll +20 yaw 180",
+   "height": 1.25,
+   "top_m": 1.282897707063466,
+   "occupant_clearance_m": 0.11016939930346957,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.1475371718406675,
+   "ring_open": 0.8333333333333334,
+   "rays_on_chair": 0.031509166666666664,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0,
+   "front 1.0 m/s": {
+    "floor": 0.939,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.901,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.118,
+    "leg": 0.404,
+    "lying person": 0.25,
+    "queue post": 0.664,
+    "table edge": 0.552,
+    "wall fixture": 0.817,
+    "head-height edge": 0.975
+   },
+   "right": {
+    "floor": 0.095,
+    "leg": 0.213,
+    "lying person": 0.083,
+    "queue post": 0.415,
+    "table edge": 0.296,
+    "wall fixture": 0.511,
+    "head-height edge": 0.771
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.0,
+    "lying person": 0.0,
+    "queue post": 0.026,
+    "table edge": 0.0,
+    "wall fixture": 0.203,
+    "head-height edge": 0.661
+   },
+   "score 1.0 m/s": 1.043,
+   "score 6 km/h": 1.001
+  },
+  "lowest_robust": {
+   "name": "right 1.35 m upright pitch +45 roll +20 yaw 0",
+   "height": 1.35,
+   "top_m": 1.382897707063466,
+   "occupant_clearance_m": 0.11681544195640188,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 0.7777777777777778,
+   "rays_on_chair": 0.019370833333333334,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0,
+   "front 1.0 m/s": {
+    "floor": 0.984,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.92,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.193,
+    "leg": 0.398,
+    "lying person": 0.27,
+    "queue post": 0.632,
+    "table edge": 0.528,
+    "wall fixture": 0.745,
+    "head-height edge": 0.905
+   },
+   "right": {
+    "floor": 0.084,
+    "leg": 0.181,
+    "lying person": 0.065,
+    "queue post": 0.376,
+    "table edge": 0.262,
+    "wall fixture": 0.45,
+    "head-height edge": 0.633
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.0,
+    "lying person": 0.0,
+    "queue post": 0.013,
+    "table edge": 0.0,
+    "wall fixture": 0.116,
+    "head-height edge": 0.463
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 1.023
+  },
+  "recommended": {
+   "name": "right 1.45 m inverted pitch +0 roll +20 yaw 180",
+   "height": 1.45,
+   "top_m": 1.5150253308263648,
+   "occupant_clearance_m": 0.11683400977426071,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 1.0,
+   "rays_on_chair": 0.05657,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.05319666666666667,
+   "front 1.0 m/s": {
+    "floor": 0.971,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.928,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.739,
+    "leg": 0.95,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 0.64
+   },
+   "right": {
+    "floor": 0.055,
+    "leg": 0.161,
+    "lying person": 0.239,
+    "queue post": 0.648,
+    "table edge": 0.68,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "rear": {
+    "floor": 0.437,
+    "leg": 0.599,
+    "lying person": 0.75,
+    "queue post": 0.828,
+    "table edge": 0.998,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 1.031
+  },
+  "best_overall": {
+   "name": "right 1.55 m inverted pitch +5 roll -10 yaw 0",
+   "height": 1.55,
+   "top_m": 1.6130080648139289,
+   "occupant_clearance_m": 0.1168311512157609,
+   "fits_aircraft_doors": true,
+   "floor_gap_m": 0.04753717184066786,
+   "ring_open": 1.0,
+   "rays_on_chair": 0.0005825,
+   "rays_on_occupant": 0.0,
+   "rays_on_bracket": 0.0528575,
+   "front 1.0 m/s": {
+    "floor": 0.991,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "front 6 km/h": {
+    "floor": 0.959,
+    "leg": 1.0,
+    "lying person": 1.0,
+    "queue post": 1.0,
+    "table edge": 1.0,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "left": {
+    "floor": 0.069,
+    "leg": 0.242,
+    "lying person": 0.162,
+    "queue post": 0.925,
+    "table edge": 0.931,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "right": {
+    "floor": 0.159,
+    "leg": 0.355,
+    "lying person": 0.522,
+    "queue post": 0.841,
+    "table edge": 0.951,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "rear": {
+    "floor": 0.0,
+    "leg": 0.021,
+    "lying person": 0.046,
+    "queue post": 0.712,
+    "table edge": 0.883,
+    "wall fixture": 1.0,
+    "head-height edge": 1.0
+   },
+   "score 1.0 m/s": 1.053,
+   "score 6 km/h": 1.053
+  }
+ }
+}
